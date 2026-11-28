@@ -200,7 +200,7 @@ html[data-theme="rose"] .thp button.on{color:#3a0f22}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const ls={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const API='/api';
+const API='https://api.otkroikogda.ru';
 const MSG={invalid_credentials:'Неверный логин или пароль',login_taken:'Такой логин уже занят',invalid_login:'Логин: латиница, цифры, _, от 3 до 32 символов',weak_password:'Пароль минимум 8 символов',invalid_email:'Некорректный email',unauthorized:'Сессия не найдена, войдите заново',limit_reached:'Достигнут лимит тарифа',empty_letter:'Заполните заголовок и текст'};
 let letters=[],timer;
 
